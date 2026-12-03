@@ -1,4 +1,4 @@
-import { regionPoints, towns } from '../data'
+import { regionPoints, towns, radiusMetres } from '../data'
 import { ArrowIcon } from './Icons'
 import { SectionKicker } from './Capabilities'
 import { ServiceAreaMap } from './ServiceAreaMap'
@@ -29,7 +29,7 @@ export function Region() {
           <div className="footprint-body">
             <div className="footprint-head">
               <span className="overline muted">Operating footprint</span>
-              <span className="radius">120 km radius</span>
+              <span className="radius">{radiusMetres/1000} km radius</span>
             </div>
             <ul>
               {towns.map((town) => (
@@ -37,7 +37,7 @@ export function Region() {
               ))}
             </ul>
             <p>
-              Outside these areas? We take on programs across Victoria where the scope suits our
+              Outside these areas? We take on projects outside of these areas where the scope suits our
               plant and crew.
             </p>
           </div>

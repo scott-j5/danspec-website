@@ -21,6 +21,8 @@ export const email = 'info@danspec.com.au'
 export const web3formsAccessKey = 'a8b4ddbb-1135-4787-b256-ea606be2e638'
 export const depot = '57 McMillan Rd, Echuca VIC 3564'
 export const depotHref = 'https://maps.app.goo.gl/znrgbm37XahHPtx26'
+export const depotLatLng: [number, number] = [-36.1445053, 144.7618342]
+export const radiusMetres = 110000
 
 export const nav = [
   { label: 'Capabilities', href: '#capabilities' },

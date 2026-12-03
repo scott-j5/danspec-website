@@ -1,10 +1,8 @@
 import { useEffect, useRef } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
-import { depot } from '../data'
+import { depot, depotLatLng, radiusMetres } from '../data'
 
-const depotLatLng: L.LatLngExpression = [-36.1445053, 144.7618342]
-const radiusMetres = 110_000
 
 export function ServiceAreaMap() {
   const container = useRef<HTMLDivElement>(null)

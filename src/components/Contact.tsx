@@ -1,5 +1,6 @@
 import { type FormEvent, useState } from 'react'
 import { depot, depotHref, email, images, phone, phoneHref, workTypes } from '../data'
+import { sendEnquiry } from '../sendEnquiry'
 import { ArrowIcon, ClockIcon, MailIcon, PhoneIcon, PinIcon } from './Icons'
 
 type FormState = {
@@ -32,14 +33,25 @@ const details = [
 export function Contact() {
   const [form, setForm] = useState<FormState>(emptyForm)
   const [sent, setSent] = useState(false)
+  const [sending, setSending] = useState(false)
+  const [error, setError] = useState('')
 
   function update(field: keyof FormState, value: string) {
     setForm((current) => ({ ...current, [field]: value }))
   }
 
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    setSent(true)
+    setSending(true)
+    setError('')
+    try {
+      await sendEnquiry(form)
+      setSent(true)
+    } catch (caught) {
+      setError(caught instanceof Error ? caught.message : 'The enquiry could not be sent.')
+    } finally {
+      setSending(false)
+    }
   }
 
   return (
@@ -57,16 +69,15 @@ export function Contact() {
             you need built.
           </h2>
           <p className="contact-copy">
-            Send through the scope, the location and the timeframe. Our estimating team replies
-            within two business days — sooner if the program is already funded.
+            Send through the scope, the location and the timeframe and our estimating team will be in touch.
           </p>
 
           {sent ? (
             <div className="form-success" role="status">
               <h3>Enquiry received.</h3>
               <p>
-                Thanks {form.name.split(' ')[0]}. We’ll come back within two business days with a
-                straight answer on scope and availability.
+                Thanks {form.name.split(' ')[0]}. We’ll review your enquiry and be in touch shortly to discuss
+                scope and availability.
               </p>
               <button
                 type="button"
@@ -161,10 +172,12 @@ export function Contact() {
                 />
               </label>
               <div className="form-submit full">
-                <button className="btn btn-accent clip" type="submit">
-                  Send enquiry <ArrowIcon />
+                <button className="btn btn-accent clip" type="submit" disabled={sending}>
+                  {sending ? 'Sending…' : 'Send enquiry'} {!sending && <ArrowIcon />}
                 </button>
-                <p>No obligation — just a straight answer on scope and availability.</p>
+                <p className={error ? 'form-error' : undefined} role={error ? 'alert' : undefined}>
+                  {error || 'No obligation — just a straight answer on scope and availability.'}
+                </p>
               </div>
             </form>
           )}

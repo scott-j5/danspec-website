@@ -877,6 +877,41 @@ ol {
   aspect-ratio: 16 / 10;
 }
 
+.service-map {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  z-index: 0;
+  background: var(--muted);
+}
+
+.service-map .leaflet-pane {
+  z-index: 1;
+}
+
+.service-map .leaflet-top,
+.service-map .leaflet-bottom {
+  z-index: 2;
+}
+
+.depot-pin {
+  background: var(--accent);
+  border: 2px solid var(--fg);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgb(153 204 51 / 35%);
+}
+
+.service-map .leaflet-popup-content {
+  margin: 10px 14px;
+  font-family: var(--font);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--fg);
+}
+
+.service-map .leaflet-popup-content strong {
+  font-family: var(--heading);
+}
+
 .footprint-body {
   padding: 28px;
 }
@@ -996,14 +1031,27 @@ ol {
   gap: 18px;
 }
 
-.form-submit p,
-.form-success p {
+.form-submit .btn {
+  flex: none;
+  white-space: nowrap;
+}
+
+.form-submit p {
   color: rgb(255 255 255 / 72%);
   font-family: var(--font);
   font-size: 13px;
   letter-spacing: 0;
   line-height: 1.5;
   text-transform: none;
+}
+
+.quote-form button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.form-error {
+  color: #99cc33;
 }
 
 .form-success {

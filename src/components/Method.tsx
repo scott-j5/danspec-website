@@ -11,7 +11,7 @@ export function Method() {
         <div className="method-sticky">
           <SectionKicker index="03" label="How we work" />
           <h2>
-            A program you
+            A method you
             <br />
             can hold us to.
           </h2>

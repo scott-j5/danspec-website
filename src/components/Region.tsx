@@ -1,6 +1,7 @@
-import { images, regionPoints, towns } from '../data'
+import { regionPoints, towns } from '../data'
 import { ArrowIcon } from './Icons'
 import { SectionKicker } from './Capabilities'
+import { ServiceAreaMap } from './ServiceAreaMap'
 
 export function Region() {
   return (
@@ -24,14 +25,11 @@ export function Region() {
           </a>
         </div>
         <div className="footprint">
-          <img
-            src={images.aggregate}
-            alt="Macro detail of blue-metal aggregate and an excavator bucket"
-          />
+          <ServiceAreaMap />
           <div className="footprint-body">
             <div className="footprint-head">
               <span className="overline muted">Operating footprint</span>
-              <span className="radius">100+km radius</span>
+              <span className="radius">120 km radius</span>
             </div>
             <ul>
               {towns.map((town) => (

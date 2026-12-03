@@ -93,7 +93,7 @@ export function Footer() {
       <div className="shell footer-base">
         <p>
           © {new Date().getFullYear()} Danspec Civil ABN 22 436 789 718. Danspec
-          Investments Pty Ltd ACN 147 630 957. Commercial.
+          Investments Pty Ltd ACN 147 630 957.
         </p>
         <p>
           We acknowledge the Traditional Owners of the lands on which we work and pay our respects

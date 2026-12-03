@@ -13,12 +13,12 @@ export const images = {
   // subdivision: fill('4bc11eef7_generated_image.png', 'w_900,h_560'),
   // drainage: fill('bd30d08e4_generated_image.png', 'w_900,h_620'),
   drainage: 'danspec-excavators.jpg',
-  aggregate: fill('fe0d5e751_generated_image.png', 'w_900,h_560'),
 }
 
 export const phone = '0448 22 44 66'
 export const phoneHref = 'tel:+61448224466'
 export const email = 'info@danspec.com.au'
+export const web3formsAccessKey = 'a8b4ddbb-1135-4787-b256-ea606be2e638'
 export const depot = '57 McMillan Rd, Echuca VIC 3564'
 export const depotHref = 'https://maps.app.goo.gl/znrgbm37XahHPtx26'
 

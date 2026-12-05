@@ -1,4 +1,4 @@
-import { depot, depotLatLng, email, LOGO, phoneHref, towns } from './data'
+import { depot, depotLatLng, email, LOGO, phoneHref, towns } from './data.js'
 
 const siteUrl = 'https://danspec.com.au'
 
@@ -44,7 +44,7 @@ export function localBusiness() {
       opens: '07:00',
       closes: '17:00',
     },
-    areaServed: towns.map((name) => ({
+    areaServed: towns.map((name: string) => ({
       '@type': 'City',
       name,
     })),

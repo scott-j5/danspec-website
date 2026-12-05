@@ -12,18 +12,17 @@ export function Hero() {
         />
       </div>
       <div className="shell hero-content">
-        <p className="eyebrow">
-          <span className="rule" />
-          Civil construction · Est. 2010
-        </p>
         <h1>
+          <span className="eyebrow">
+            <span className="rule" />
+            Civil construction · Echuca Moama · Est. 2010
+          </span>
           We build the ground
           <br />
           the region <span>runs on.</span>
         </h1>
         <p className="lede">
-          Roads, drainage and pavements. Subdivision projects and utility infrastructure.
-          Delivered by a local crew who know the soil, the councils and the weather along the Murray.
+          Specialising in Roads, drainage, subdivisions and utility infrastructure across Northern Victoria, Southern NSW & Beyond.
         </p>
         <div className="hero-actions">
           <a className="btn btn-accent clip" href="#contact">
@@ -43,7 +42,7 @@ export function Hero() {
         </dl>
       </div>
       <p className="visually-hidden">
-        Newly sealed regional road cutting through Victorian grassland at golden hour
+        Newly sealed fox island bridge road cutting through Victorian grassland at golden hour
       </p>
     </section>
   )

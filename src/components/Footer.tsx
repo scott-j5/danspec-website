@@ -42,16 +42,16 @@ export function Footer() {
           <h3>Capabilities</h3>
           <ul>
             <li>
-              <a href="#capabilities">Roads &amp; pavements</a>
+              <a href="/#capabilities">Roads &amp; pavements</a>
             </li>
             <li>
-              <a href="#capabilities">Drainage &amp; stormwater</a>
+              <a href="/#capabilities">Drainage &amp; stormwater</a>
             </li>
             <li>
-              <a href="#capabilities">Subdivision civil works</a>
+              <a href="/#capabilities">Subdivision civil works</a>
             </li>
             <li>
-              <a href="#capabilities">Utility infrastructure</a>
+              <a href="/#capabilities">Utility infrastructure</a>
             </li>
           </ul>
         </div>
@@ -59,16 +59,16 @@ export function Footer() {
           <h3>Company</h3>
           <ul>
             <li>
-              <a href="#projects">Recent projects</a>
+              <a href="/projects">Recent projects</a>
             </li>
             <li>
-              <a href="#method">How we work</a>
+              <a href="/#method">How we work</a>
             </li>
             <li>
-              <a href="#region">Where we work</a>
+              <a href="/#region">Where we work</a>
             </li>
             <li>
-              <a href="#contact">Request a quote</a>
+              <a href="/#contact">Request a quote</a>
             </li>
           </ul>
         </div>
@@ -85,7 +85,7 @@ export function Footer() {
               <a href={depotHref} target="_blank" rel="noopener noreferrer">{depot}</a>
             </li>
           </ul>
-          <a className="btn btn-accent clip footer-cta" href="#contact">
+          <a className="btn btn-accent clip footer-cta" href="/#contact">
             Start a project <ArrowIcon />
           </a>
         </div>

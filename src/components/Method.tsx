@@ -16,6 +16,7 @@ export function Method() {
             can hold us to.
           </h2>
           <p className="section-copy">
+            Your full service civil construction partner.
             Civil work is judged long after the crew leaves: by how the pavement performs after
             three winters, and by whether the paperwork stands up. Both are built in from day one.
           </p>

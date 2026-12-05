@@ -14,13 +14,13 @@ export function Capabilities() {
               one standard of finish.
             </h2>
             <p className="section-copy">
-              Most civil programs fail in the join between trades. We carry the earthworks, the
-              pavement and the services under one contract — one program, one superintendent, one
-              set of quality records.
+              With a diverse range of equipment and extensive expertise, Danspec civil is fully equipped to deliver even the most challenging scopes.
+              <br />
+              — If it goes in, or on the ground, we can do it.
             </p>
           </div>
           <a className="btn btn-outline" href="#contact">
-            Discuss your program <ArrowIcon />
+            Discuss your project <ArrowIcon />
           </a>
         </div>
 

@@ -69,7 +69,7 @@ export function Contact() {
             you need built.
           </h2>
           <p className="contact-copy">
-            Send through the scope, the location and the timeframe and our estimating team will be in touch.
+            Reach out to discuss your project and we'll be in touch to discuss scope and availability.
           </p>
 
           {sent ? (
@@ -186,10 +186,10 @@ export function Contact() {
         <aside>
           <figure>
             <img
-              src={images.drainage}
+              src={images.contact}
               alt="Concrete culvert sections being set into a stormwater trench"
             />
-            <figcaption>Moama Solar Farm</figcaption>
+            <figcaption>Danspec Civil Crew</figcaption>
           </figure>
           <ul className="contact-details">
             {details.map((item) => {

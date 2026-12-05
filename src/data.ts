@@ -7,12 +7,12 @@ const fill = (file: string, size: string) =>
 
 export const images = {
   hero: 'fox-island-bridge-roadworks.jpg',
-  //hero: fill('e78070ef4_generated_image.png', 'w_1940,h_901'),
   roads: fill('676690891_generated_image.png', 'w_900,h_560'),
   subdivision: 'murray-sound.jpg',
-  // subdivision: fill('4bc11eef7_generated_image.png', 'w_900,h_560'),
-  // drainage: fill('bd30d08e4_generated_image.png', 'w_900,h_620'),
+  earthworks: 'earthworks.jpg',
+  utilities: 'conduit-install.jpg',
   drainage: 'danspec-excavators.jpg',
+  contact: 'danspec-crew.jpg',
 }
 
 export const phone = '0448 22 44 66'
@@ -25,17 +25,17 @@ export const depotLatLng: [number, number] = [-36.1445053, 144.7618342]
 export const radiusMetres = 110000
 
 export const nav = [
-  { label: 'Capabilities', href: '#capabilities' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Method', href: '#method' },
-  { label: 'Region', href: '#region' },
+  { label: 'Capabilities', href: '/#capabilities' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'Method', href: '/#method' },
+  { label: 'Region', href: '/#region' },
 ]
 
 export const stats = [
   { value: '16+', label: 'Years in operation' },
   { value: '200+', label: 'Projects delivered' },
   { value: 'GPS', label: 'Equipped plant & Equipment' },
-  { value: '3x', label: 'ISO Certified systems' },
+  { value: 'ISO', label: 'Certified systems' },
 ]
 
 export const compliance = [
@@ -52,21 +52,34 @@ export const disciplines = [
     title: 'Roads, drainage & pavements',
     image: images.roads,
     alt: 'Paving machine laying fresh asphalt on a rural road at golden hour',
-    body: 'Full pavement reconstruction, reseals and new sealed roads. Kerb and channel, table drains, culverts and trunk stormwater — built to council specification and handed over with survey, compaction and hold-point records.',
+    body: 'New Roads, full pavement reconstruction & Grading. Kerb and channel, streetscapes, table drains & culverts.',
     points: [
       'Pavement reconstruction & stabilisation',
       'Kerb, channel & footpath construction',
-      'Culverts & trunk stormwater',
+      'Road Maintenance & Grading',
+      'Culverts & stormwater',
     ],
   },
   {
     index: '02',
-    title: 'Subdivisions & utility infrastructure',
-    image: images.subdivision,
+    title: 'Bulk Earthworks & Subdivisions',
+    image: images.earthworks,
     alt: 'Aerial view of a new residential subdivision with freshly graded lots and new roads',
     body: 'Bulk and detailed earthworks through to authority handover: internal roads, stormwater, water and sewer reticulation, and lot servicing for residential, industrial and rural-residential estates.',
     points: [
       'Bulk & detailed earthworks',
+      'Water & sewer reticulation',
+      'Lot servicing & authority handover',
+    ],
+  },
+  {
+    index: '03',
+    title: 'Utility infrastructure',
+    image: images.utilities,
+    alt: 'Aerial view of a new residential subdivision with freshly graded lots and new roads',
+    body: 'Bulk and detailed earthworks through to authority handover: internal roads, stormwater, water and sewer reticulation, and lot servicing for residential, industrial and rural-residential estates.',
+    points: [
+      'VEDN Works',
       'Water & sewer reticulation',
       'Lot servicing & authority handover',
     ],
@@ -102,11 +115,12 @@ export const plantList = [
 
 export const projects = [
   {
+    headline: true,
     tag: 'Roads & pavements',
-    client: 'Macedon Ranges Shire · 2024',
-    title: 'Kyneton–Redesdale Road rehabilitation',
+    client: 'Campaspe Shire Council',
+    title: 'Fox Island Bridge Roadworks',
     body: 'Full-depth reconstruction of a 6.4 km rural link, including widened shoulders, new table drains and guardrail reinstatement delivered under traffic.',
-    image: images.roads,
+    image: 'fox-island-bridge-roadworks.jpg',
     alt: 'Asphalt paver and roller reconstructing a rural road',
     metrics: [
       { value: '6.4km', label: 'Pavement rebuilt' },
@@ -114,11 +128,12 @@ export const projects = [
     ],
   },
   {
+    headline: true,
     tag: 'Subdivisions',
-    client: 'Private developer · 2023',
-    title: 'Campbells Creek estate, stages 2–3',
+    client: 'Private developer',
+    title: 'Murray Sound Estate Stage 2',
     body: 'Civil works for 26 residential lots: bulk earthworks, internal road construction, stormwater, sewer and water reticulation through to authority handover.',
-    image: images.subdivision,
+    image: 'murray-sound.jpg',
     alt: 'Aerial view of graded lots and new roads in a subdivision',
     metrics: [
       { value: '14.2ha', label: 'Site works' },
@@ -126,11 +141,129 @@ export const projects = [
     ],
   },
   {
-    tag: 'Drainage & utilities',
-    client: 'Strathbogie Shire · 2024',
-    title: 'Nagambie flood relief drainage',
+    headline: false,
+    tag: 'Subdivisions',
+    client: 'Discovery Parks',
+    title: 'Echcua Park Expansion',
+    body: 'Civil works for 26 residential lots: bulk earthworks, internal road construction, stormwater, sewer and water reticulation through to authority handover.',
+    image: 'land-development-echuca.jpg',
+    alt: 'Aerial view of graded lots and new roads in a subdivision',
+    metrics: [
+      { value: '14.2ha', label: 'Site works' },
+      { value: '26', label: 'Lots serviced' },
+    ],
+  },
+  {
+    headline: true,
+    tag: 'Utilities',
+    client: 'YES Group · 2025',
+    title: 'Moama Solar Farm',
     body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
     image: images.drainage,
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '1.2km', label: 'New drainage line' },
+      { value: '4,100m³', label: 'Excavated' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Roads & Pavements',
+    client: 'Campaspe Shire Council',
+    title: 'Echuca Kerb & Channel Renewals',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: 'echuca-k&c.jpg',
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '6', label: 'Sites' },
+      { value: '600m', label: 'Kerb replaced' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Fabrication',
+    client: 'Campaspe Shire Council',
+    title: 'Riverboat Dock DDA Walkway',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: images.drainage,
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '1.2km', label: 'New drainage line' },
+      { value: '4,100m³', label: 'Excavated' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Public Spaces',
+    client: 'Campaspe Shire Council',
+    title: 'Gunbower Lions Park',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: 'gunbower-lions-park.jpg',
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '1.2km', label: 'New drainage line' },
+      { value: '4,100m³', label: 'Excavated' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Precast Concrete',
+    client: 'DEECA',
+    title: 'Cohuna Island Crossings',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: 'deeca-cohuna-crossings.jpg',
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '900', label: 'Precast sleepers poured' },
+      { value: '15km', label: 'Tracks Graded' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Roads & Pavements',
+    client: 'Clarke Hopkins Clarke',
+    title: 'St Josephs College External Civil Package',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: images.drainage,
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '1.2km', label: 'New drainage line' },
+      { value: '4,100m³', label: 'Excavated' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Utilities',
+    client: '-',
+    title: 'Bald Hills Terminal Station Civil Package',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: images.drainage,
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '1.2km', label: 'New drainage line' },
+      { value: '4,100m³', label: 'Excavated' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Utilities',
+    client: '-',
+    title: 'Bald Hills Terminal Station Civil Package',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: 'bald-hills-2.jpg',
+    alt: 'Precast concrete drainage pipes being installed in an excavated trench',
+    metrics: [
+      { value: '1.2km', label: 'New drainage line' },
+      { value: '4,100m³', label: 'Excavated' },
+    ],
+  },
+  {
+    headline: false,
+    tag: 'Roads & Pavements',
+    client: 'Discovery Parks',
+    title: 'Nagambie Roads',
+    body: 'New trunk stormwater and box culvert system relieving a known flood path through the township, with an upgraded outfall to the Goulburn.',
+    image: 'discovery-nagambie-roads.jpg',
     alt: 'Precast concrete drainage pipes being installed in an excavated trench',
     metrics: [
       { value: '1.2km', label: 'New drainage line' },

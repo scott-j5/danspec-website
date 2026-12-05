@@ -15,41 +15,46 @@ export function Projects() {
           </p>
         </div>
 
-        <div className="project-grid">
-          {projects.map((project) => (
-            <article key={project.title}>
-              <div className="project-media">
-                <img src={project.image} alt={project.alt} />
-                <span>{project.tag}</span>
-              </div>
-              <p className="client">{project.client}</p>
-              <h3>{project.title}</h3>
-              <p>{project.body}</p>
-              <dl>
-                {project.metrics.map((metric) => (
-                  <div key={metric.label}>
-                    <dt>{metric.value}</dt>
-                    <dd>{metric.label}</dd>
-                  </div>
-                ))}
-              </dl>
-            </article>
-          ))}
-        </div>
+        <ProjectGrid items={projects.filter((project) => project.headline)} />
 
         <div className="tender-bar">
           <div>
-            <h3>Need references for a tender?</h3>
+            <h3>Want to see more?</h3>
             <p>
-              We can provide project sheets, council referee contacts and current capacity
-              statements for any of the programs above.
+              View more projects, or reach out for our current capability statement
             </p>
           </div>
-          <a className="btn btn-primary clip" href="#contact">
-            Ask for project sheets <ArrowIcon />
+          <a className="btn btn-primary clip" href="/projects">
+            View Projects <ArrowIcon />
           </a>
         </div>
       </div>
     </section>
+  )
+}
+
+export function ProjectGrid({ items }: { items: typeof projects }) {
+  return (
+    <div className="project-grid">
+      {items.map((project) => (
+        <article key={project.title}>
+          <div className="project-media">
+            <img src={project.image} alt={project.alt} />
+            <span>{project.tag}</span>
+          </div>
+          <p className="client">{project.client}</p>
+          <h3>{project.title}</h3>
+          <p>{project.body}</p>
+          <dl>
+            {project.metrics.map((metric) => (
+              <div key={metric.label}>
+                <dt>{metric.value}</dt>
+                <dd>{metric.label}</dd>
+              </div>
+            ))}
+          </dl>
+        </article>
+      ))}
+    </div>
   )
 }

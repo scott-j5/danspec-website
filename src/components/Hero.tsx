@@ -22,7 +22,7 @@ export function Hero() {
           the region <span>runs on.</span>
         </h1>
         <p className="lede">
-          Specialising in Roads, drainage, subdivisions and utility infrastructure across Northern Victoria, Southern NSW & Beyond.
+          Your partner for construction of Roads, drainage, subdivisions and utility infrastructure across Northern Victoria, Southern NSW & Beyond.
         </p>
         <div className="hero-actions">
           <a className="btn btn-accent clip" href="#contact">

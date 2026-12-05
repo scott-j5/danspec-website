@@ -88,6 +88,14 @@ export const disciplines = [
 
 export const plantList = [
   {
+    title: 'In-House Fabrication',
+    body: 'For those civil projects that extend beyond the ground.',
+  },
+  {
+    title: 'Road Maintenance & Grading',
+    body: 'Resheeting and maitenance grading of local roads & tracks.',
+  },
+  {
     title: 'Site cut & bulk earthworks',
     body: 'Cut to fill, batter works and material cartage with GPS-guided plant.',
   },
@@ -97,19 +105,23 @@ export const plantList = [
   },
   {
     title: 'Excavation & trenching',
-    body: 'Service crossings, under-boring and shoring in tight urban frontages.',
+    body: 'Service crossings, under-boring and shoring in tight urban areas.',
   },
   {
     title: 'Asphalt & concrete pavement',
-    body: 'Basecourse, prime, seal and jointing held to compaction tolerance.',
+    body: 'Basecourse, prime, seal and finishing to the finest tolerances using UTS machine control.',
   },
   {
     title: 'Maintenance & repairs',
-    body: 'Pothole patching, drainage cleaning and unsealed road re-sheeting.',
+    body: 'Pothole patching, drainage reinstatement and unsealed road maintenance.',
+  },
+  {
+    title: 'Custom Pre-Cast Concrete',
+    body: 'Fabrication of moulds and pouring of custom items where required for unique project scopes.',
   },
   {
     title: 'Survey & as-constructed',
-    body: 'Set-out, levels, quality records and as-built documentation.',
+    body: 'Full suite of Trimble GPS/UTS equipment for accurate and efficient setout, predictable construction and quality control.',
   },
 ]
 

@@ -14,7 +14,7 @@ export function Capabilities() {
               one standard of finish.
             </h2>
             <p className="section-copy">
-              With a diverse range of equipment and extensive expertise, Danspec civil is fully equipped to deliver even the most challenging scopes.
+              With a diverse range of equipment and extensive experience, Danspec civil is fully equipped to deliver even the most challenging project scopes.
               <br />
               — If it goes in, or on the ground, we can do it.
             </p>
@@ -45,7 +45,7 @@ export function Capabilities() {
         </div>
 
         <div className="plant">
-          <span className="overline muted">Also on the plant list</span>
+          <span className="overline muted">Other core capabilities</span>
           <div className="plant-grid">
             {plantList.map((item, index) => (
               <div key={item.title}>

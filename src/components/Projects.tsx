@@ -7,11 +7,11 @@ export function Projects() {
     <section className="section" id="projects">
       <div className="shell">
         <div className="section-head">
-          <SectionKicker index="02" label="Selected delivery" />
+          <SectionKicker index="02" label="Projects" />
           <h2>Work you can drive on.</h2>
           <p className="section-copy">
-            A sample of recent programs across central and north-east Victoria — council roads,
-            private subdivisions and the drainage that keeps them working.
+            A sample of projects recently delivered across northern and central Victoria — Local council,
+            Government and private sector works to keep our region running.
           </p>
         </div>
 

@@ -51,7 +51,7 @@ export const disciplines = [
     index: '01',
     title: 'Roads, drainage & pavements',
     image: images.roads,
-    alt: 'Paving machine laying fresh asphalt on a rural road at golden hour',
+    alt: 'Paving machine laying asphalt at golden hour',
     body: 'New Roads, full pavement reconstruction & Grading. Kerb and channel, streetscapes, table drains & culverts.',
     points: [
       'Pavement reconstruction & stabilisation',
@@ -63,25 +63,26 @@ export const disciplines = [
   {
     index: '02',
     title: 'Bulk Earthworks & Subdivisions',
-    image: images.earthworks,
+    image: images.subdivision,
     alt: 'Aerial view of a new residential subdivision with freshly graded lots and new roads',
-    body: 'Bulk and detailed earthworks through to authority handover: internal roads, stormwater, water and sewer reticulation, and lot servicing for residential, industrial and rural-residential estates.',
+    body: 'Bulk and detailed earthworks through to authority handover: internal roads, stormwater, water and sewer reticulation, and lot servicing for residential & industrial estates.',
     points: [
       'Bulk & detailed earthworks',
-      'Water & sewer reticulation',
-      'Lot servicing & authority handover',
+      'Electrical, water & sewer reticulation',
+      'Concrete & Asphalt Pavements',
     ],
   },
   {
     index: '03',
     title: 'Utility infrastructure',
     image: images.utilities,
-    alt: 'Aerial view of a new residential subdivision with freshly graded lots and new roads',
-    body: 'Bulk and detailed earthworks through to authority handover: internal roads, stormwater, water and sewer reticulation, and lot servicing for residential, industrial and rural-residential estates.',
+    alt: 'View of electrical conduit being installed in trenches',
+    body: 'Civil works delivered to support complex utility & renewable energy infrastructure projects.',
     points: [
       'VEDN Works',
-      'Water & sewer reticulation',
-      'Lot servicing & authority handover',
+      'Renewable Energy Projects',
+      'Drainage & Irrigation Infrastructure',
+      'Water & Sewer Reticulation',
     ],
   },
 ]
@@ -105,7 +106,7 @@ export const plantList = [
   },
   {
     title: 'Excavation & trenching',
-    body: 'Service crossings, under-boring and shoring in tight urban areas.',
+    body: 'Service trenching, under-boring and shoring in tight urban areas.',
   },
   {
     title: 'Asphalt & concrete pavement',
@@ -113,7 +114,7 @@ export const plantList = [
   },
   {
     title: 'Maintenance & repairs',
-    body: 'Pothole patching, drainage reinstatement and unsealed road maintenance.',
+    body: 'Sealed road rehabilitation, drainage reinstatement and unsealed road maintenance.',
   },
   {
     title: 'Custom Pre-Cast Concrete',
@@ -287,41 +288,43 @@ export const projects = [
 export const steps = [
   {
     title: 'Scope & investigation',
-    body: 'We walk the site with you, test the ground, check levels and services, and price what is actually there — not what was assumed.',
+    body: 'Every successful project starts with understanding the site. We work with our clients to establish the scope, identify constraints and develop practical, cost-effective construction solutions.',
   },
   {
     title: 'Program & mobilisation',
-    body: 'A staged program with traffic management, permits and authority approvals locked in before plant arrives.',
+    body: 'We plan ahead to ensure works get off to the right start. From construction sequencing and resource allocation to permits and approvals, we coordinate the details before work begins.',
   },
   {
     title: 'Delivery',
-    body: 'One superintendent, weekly look-aheads and hold points witnessed with survey and compaction records as work proceeds.',
+    body: 'Experienced personnel, modern equipment and hands-on project management keep works moving. We maintain open communication throughout construction, with a strong focus on safety and quality.',
   },
   {
     title: 'Handover',
-    body: 'As-constructed drawings, quality records and a defects period backed by a local crew that can be back on site in a day.',
+    body: 'Lasting relationships with our clients is paramount at Danspec Civil, with our commitment extending beyond construction. Providing comprehensive handover and as-constructed documentation, and providing ongoing support for our clients after project completion.',
   },
 ]
 
 export const principles = [
   {
     title: 'Safety first, always',
-    body: 'Every crew member inducted, every plant pre-started, every trench shored or battered. No exceptions for small jobs.',
+    body: 'We look after our people and the communities in which we work. Safe work practices are part of everything we do, from planning through to completion.',
   },
   {
-    title: 'Quality that holds',
-    body: 'Compaction tested on site, levels checked against design, and records handed over in the format your engineer expects.',
+    title: 'Quality built in',
+    body: 'We believe good work speaks for itself. Attention to detail, experienced people and the right equipment underpin the quality of every project we deliver.',
   },
   {
-    title: 'Environmental care',
-    body: 'Erosion and sediment controls maintained daily, imported material tracked, and cleared vegetation offset where required.',
+    title: 'Environmental responsibility',
+    body: 'We work with respect for our surroundings, taking practical steps to minimise our environmental footprint and protect the landscapes in which we operate.',
   },
 ]
 
 export const regionPoints = [
-  'Local crews and local suppliers first — materials sourced within the region where specification allows.',
-  'Two apprentices on the books every year, trained on survey, plant and quality testing.',
-  "Working with each council's road management plan, not around it.",
+  'Locally based, with an established network of regional suppliers, subcontractors and skilled personnel.',
+  'An understanding of local conditions, from soil types and waterways to the challenges of working in remote environments.',
+  'Supporting regional communities through local employment, procurement and investment.',
+  'Long-standing relationships with local councils, government agencies and regional businesses.',
+  'Local resources and equipment that allow us to respond quickly and provide ongoing support.',
 ]
 
 export const towns = [

@@ -17,8 +17,9 @@ export function Method() {
           </h2>
           <p className="section-copy">
             Your full service civil construction partner.
-            Civil work is judged long after the crew leaves: by how the pavement performs after
-            three winters, and by whether the paperwork stands up. Both are built in from day one.
+            Our team is fully equipped to deliver even the most challenging project scopes.
+            Drawing on decades of experience, and utilising our extensive fleet of plant and equipment to deliver projects on time and on budget.
+            <br/>With Danspec Civil, Quality & Reliability are built in from day one.
           </p>
         </div>
         <div>

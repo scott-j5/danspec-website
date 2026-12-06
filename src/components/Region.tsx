@@ -11,9 +11,7 @@ export function Region() {
           <SectionKicker index="04" label="Where we work" />
           <h2>Regional by choice, not by default.</h2>
           <p className="section-copy">
-            Our yard is in Echuca and our crews live within an hour of it. That is why we can
-            mobilise in a morning, why our supervisors know the local roads, and why the same
-            people who build the job come back to look after it.
+            Based in Echcua, our local crew understand rural values and take pride in what they deliver for our community.
           </p>
           <ul className="ticks region-ticks">
             {regionPoints.map((point) => (

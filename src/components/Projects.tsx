@@ -10,7 +10,7 @@ export function Projects() {
           <SectionKicker index="02" label="Projects" />
           <h2>Work you can drive on.</h2>
           <p className="section-copy">
-            A sample of projects recently delivered across northern and central Victoria — Local council,
+            A sample of projects recently delivered across Northern Victoria & Southern NSW — Local council,
             Government and private sector works to keep our region running.
           </p>
         </div>

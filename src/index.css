@@ -309,7 +309,7 @@ ol {
   min-height: 86vh;
   flex-direction: column;
   justify-content: flex-end;
-  padding-top: 96px;
+  padding-top: 160px;
 }
 
 .eyebrow {
@@ -408,6 +408,7 @@ ol {
 .compliance-inner {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 28px;
   min-height: 69px;
   padding-block: 16px;
@@ -416,6 +417,7 @@ ol {
 .compliance ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px 40px;
   color: rgb(26 28 30 / 70%);
   font-size: 13px;
@@ -1257,6 +1259,19 @@ ol {
     border-bottom: 0;
   }
 
+  .compliance-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .compliance ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 24px;
+    width: 100%;
+  }
+
   .stat-grid,
   .discipline-grid,
   .project-grid,
@@ -1313,9 +1328,4 @@ ol {
     grid-template-columns: 1fr;
   }
 
-  .compliance-inner {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-  }
 }
